@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVSU MARKET - Register & Log In</title>  
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="auth-header">
+        <h2>CvSU MARKET</h2>
+        <p>STUDENT MARKETPLACE</p>
+    </header>
+
+    <div class="auth-wrapper">
+
+        <div class="welcome-section">
+            <h1>Welcome to CvSU Market</h1>
+            <p>
+                Discover local student businesses,
+                explore unique products, and support
+                fellow student entrepreneurs.
+            </p>
+
+            <div class="welcome-features">
+                <p>✦ Discover local products</p>
+                <p>✦ Support student sellers</p>
+            </div>
+        </div>
+
+        <!-- Registration Form -->
+        <div class="auth-box active" id="authBox">
+            <h1 class="auth-title">CVSU MARKET</h1>
+            <p class="auth-subtitle">Cavite State University - Main Campus Marketplace</p>
+
+            <form id="authForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="userName" placeholder="e.g., Hanaiah Blaise Mendoza" required>
+                </div>
+
+                <div class="form-group">
+                    <label>CvSU Email Address</label>
+                    <input type="email" id="userEmail" placeholder="name@cvsu.edu.ph" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Select User Role</label>
+                    <select id="userRole">
+                        <option>Buyer</option>
+                        <option>Vendor</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="userPass" placeholder="Enter your password" required>
+                </div>
+
+                <button type="submit" class="registerBtn" style="margin-top: 20px;">
+                    Register & Enter Market
+                </button>
+
+                <p style="text-align: center; margin-top: 10px;">
+                    Already have an account?
+                    <a href="#" onclick="switchForm('logBox')">Login</a>
+                </p>
+            </form>
+        </div>
+
+        <!-- Login Form -->
+        <div class="auth-box" id="logBox">
+            <h1 class="auth-title">CVSU MARKET</h1>
+            <p class="auth-subtitle">Cavite State University - Main Campus Marketplace</p>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>CvSU Email Address</label>
+                    <input type="email" id="loginEmail" placeholder="name@cvsu.edu.ph" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="loginPass" placeholder="Enter your password" required>
+                </div>
+
+                <button type="submit" class="registerBtn" style="margin-top: 20px;">
+                    LOG IN
+                </button>
+
+                <p style="text-align: center;">
+                    Don't have an account?
+                    <a href="#" onclick="switchForm('authBox')">Register</a>
+                </p>
+            </form>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
